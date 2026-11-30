@@ -37,6 +37,18 @@
   highlight: false
   doi: 10.1021/jacs.6c10135
   url: https://doi.org/10.1021/jacs.6c10135
+- id: research-square-rs-11182632
+  year: 2026
+  title: Robust Bilayer Electronic Structure and Reduced Magnetic Exchange in La2SmNi2O7
+  title_zh: La2SmNi2O7 中稳健的双层电子结构与减弱的磁交换相互作用
+  authors: Xinru Huang; Jiaxin Yan; Ruixian Liu; Zhijia Zhang; Anni Chen; Yating Luo; Hengyang Zhong; Xinman Ye;
+    Daniel Foster; Hiroki Suga; Jun Miyawaki; Dao-Xin Yao; Junjie Zhang; Thorsten Schmitt; Xingye Lu
+  citation: Research Square (2026).
+  kind: paper
+  status: preprint
+  highlight: false
+  doi: 10.21203/rs.3.rs-11182632/v1
+  url: https://doi.org/10.21203/rs.3.rs-11182632/v1
 - id: scholar-q-HalDI95KYC
   year: 2026
   title: Room-temperature topological spin textures via cobalt substitution in a kagome antiferromagnet
