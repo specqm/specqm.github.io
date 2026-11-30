@@ -73,6 +73,7 @@
   highlight: false
   doi: 10.7498/aps.75.20260632
   url: https://doi.org/10.7498/aps.75.20260632
+  pdf_url: /assets/publications/aps.75.20260632.pdf
 - id: scholar-SjuI4pbJlxcC
   year: 2026
   title: Twinning of domains and spin anisotropy in K5Fe4Ag6Te10
@@ -113,6 +114,7 @@
   highlight: false
   doi: 10.7498/aps.75.20251128
   url: https://doi.org/10.7498/aps.75.20251128
+  pdf_url: /assets/publications/aps.75.20251128.pdf
 - id: scholar-LPtt_HFRSbwC
   year: 2026
   title: d-spacing distributions as a probe of nematoelastic response in iron-based superconductors
@@ -340,6 +342,7 @@
   highlight: false
   doi: 10.7498/aps.73.20241080
   url: https://doi.org/10.7498/aps.73.20241080
+  pdf_url: /assets/publications/aps.73.20241080.pdf
 - id: scholar-LdasjJ6CEcoC
   year: 2024
   title: Cryogenic digital image correlation as a probe of strain in iron-based superconductors
