@@ -1,0 +1,5 @@
+<img class="{{ include.classes }} pi-portrait-loading"
+     src="{{ group.pi.photo | relative_url }}" alt="{{ group.pi.name[lang] | escape }}"
+     width="136" height="204" fetchpriority="high"
+     onload="this.classList.remove('pi-portrait-loading')"
+     onerror="this.classList.remove('pi-portrait-loading')">

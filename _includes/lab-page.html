@@ -15,7 +15,7 @@
 </div>
 <aside id="newsid" class="col-sm-4">
   <h3>{{ t.pi_label }}</h3>
-  <img class="img-responsive home-portrait" src="{{ group.pi.photo | relative_url }}" alt="{{ group.pi.name[lang] }}" width="136" height="170">
+  {% include pi-portrait.html classes="img-responsive home-portrait" %}
   <h4>{{ group.pi.name[lang] }}</h4><p>{{ group.pi.title[lang] }}</p>
   <p>Email: <a href="mailto:{{ group.pi.email }}">{{ group.pi.email }}</a><br>Tel: <a href="tel:+861058806525">{{ group.pi.phone }}</a></p>
   <p><a href="{{ prefix | append: '/team/' | relative_url }}">{{ t.profile_title }} &raquo;</a></p>

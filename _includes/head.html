@@ -10,6 +10,9 @@
   <link rel="icon" href="{{ '/favicon.png' | relative_url }}?v=2" sizes="192x192" type="image/png">
   <link rel="icon" href="{{ '/favicon.svg' | relative_url }}?v=2" sizes="any" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}" sizes="180x180">
+  {% if page.section == 'home' or page.section == 'team' or page.section == 'join' %}
+  <link rel="preload" as="image" href="{{ group.pi.photo | relative_url }}" fetchpriority="high">
+  {% endif %}
   <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="alternate" hreflang="{{ t.code }}" href="{{ page.url | absolute_url }}">
