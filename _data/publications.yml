@@ -1,3 +1,14 @@
+- id: cpb-aece7a
+  year: 2026
+  title: Persistence of Spin Excitations in BaFe2As2 at High Temperatures
+  title_zh: BaFe2As2 中的自旋激发在高温下依然存在
+  authors: Chang Liu; Ross Stewart; Huiqian Luo; Xingye Lu
+  citation: Chinese Physics B (2026).
+  kind: paper
+  status: published
+  highlight: false
+  doi: 10.1088/1674-1056/aece7a
+  url: https://doi.org/10.1088/1674-1056/aece7a
 - id: scholar-3NQIlFlcGxIC
   year: 2026
   title: Spin correlations in La3Ni2O7 thin films
